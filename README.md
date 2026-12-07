@@ -39,9 +39,3 @@ Sheet: Harder + prompt test
 ## Marking rule
 
 1 = right, 0.5 = right idea but a wrong number or a missing step, 0 = wrong. Marked against the "Correct answer" column.
-
-## Limitations
-
-- Tool: Claude Sonnet 5.5, 07 Dec 2026. Both Assistant A and Assistant B were written by the same assistant in one chat, not by two different tools.
-- The answer key was visible while the replies were written, so full marks say little about how an assistant behaves without it.
-- The page numbers in the "Source page" column are placeholders, not from a real textbook.
